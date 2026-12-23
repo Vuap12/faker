@@ -68,6 +68,11 @@ export type LocationDefinition = LocaleEntry<{
   county: string[];
 
   /**
+   * The names of city districts, or other subdivisions of a city such as neighborhoods, boroughs, wards, or bairros.
+   */
+  city_district: string[];
+
+  /**
    * The names of the compass directions.
    * First the 4 cardinal directions, then the 4 ordinal directions.
    */

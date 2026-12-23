@@ -12,6 +12,7 @@ import {
   fakerFR,
   fakerFR_CA,
   fakerNL,
+  fakerPT_BR,
   simpleFaker,
 } from '../../src';
 import { LocationModule } from '../../src/modules/location/module';
@@ -89,6 +90,8 @@ describe('location', () => {
     t.itEach('city');
 
     t.it('county');
+
+    t.it('cityDistrict');
 
     t.it('country');
 
@@ -171,6 +174,25 @@ describe('location', () => {
           expect(actual).toBeTruthy();
           expect(actual).toBeTypeOf('string');
           expect(faker.definitions.location.continent).toContain(actual);
+        });
+      });
+
+      describe('cityDistrict()', () => {
+        it('returns random city district', () => {
+          const actual = faker.location.cityDistrict();
+
+          expect(actual).toBeTruthy();
+          expect(actual).toBeTypeOf('string');
+          expect(faker.definitions.location.city_district).toContain(actual);
+        });
+
+        it('returns random pt_BR city district', () => {
+          const actual = fakerPT_BR.location.cityDistrict();
+
+          expect(actual).toBeTruthy();
+          expect(fakerPT_BR.definitions.location.city_district).toContain(
+            actual
+          );
         });
       });
 

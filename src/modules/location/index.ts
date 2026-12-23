@@ -2,6 +2,7 @@ export type { Language } from './language';
 export { fakeLocationBuildingNumber } from './building-number';
 export { fakeLocationCardinalDirection } from './cardinal-direction';
 export { fakeLocationCity } from './city';
+export { fakeLocationCityDistrict } from './city-district';
 export { fakeLocationContinent } from './continent';
 export { fakeLocationCountry } from './country';
 export { fakeLocationCountryCode } from './country-code';

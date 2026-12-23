@@ -8,6 +8,8 @@ exports[`location > 42 > cardinalDirection > with abbreviated option 1`] = `"E"`
 
 exports[`location > 42 > city 1`] = `"Fort Chauncey"`;
 
+exports[`location > 42 > cityDistrict 1`] = `"Riverside"`;
+
 exports[`location > 42 > continent 1`] = `"Asia"`;
 
 exports[`location > 42 > country 1`] = `"Guinea"`;
@@ -160,6 +162,8 @@ exports[`location > 1211 > cardinalDirection > noArgs 1`] = `"West"`;
 exports[`location > 1211 > cardinalDirection > with abbreviated option 1`] = `"W"`;
 
 exports[`location > 1211 > city 1`] = `"The Villages"`;
+
+exports[`location > 1211 > cityDistrict 1`] = `"High Point"`;
 
 exports[`location > 1211 > continent 1`] = `"South America"`;
 
@@ -315,6 +319,8 @@ exports[`location > 1337 > cardinalDirection > with abbreviated option 1`] = `"E
 
 exports[`location > 1337 > city 1`] = `"East Esperanza"`;
 
+exports[`location > 1337 > cityDistrict 1`] = `"Financial District"`;
+
 exports[`location > 1337 > continent 1`] = `"Antarctica"`;
 
 exports[`location > 1337 > country 1`] = `"Egypt"`;
@@ -465,6 +471,7 @@ exports[`location > LocationModule public api 1`] = `
   "buildingNumber",
   "cardinalDirection",
   "city",
+  "cityDistrict",
   "continent",
   "country",
   "countryCode",

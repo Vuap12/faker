@@ -1,6 +1,7 @@
 import { fakeLocationBuildingNumber } from './building-number';
 import { fakeLocationCardinalDirection } from './cardinal-direction';
 import { fakeLocationCity } from './city';
+import { fakeLocationCityDistrict } from './city-district';
 import { fakeLocationContinent } from './continent';
 import { fakeLocationCountry } from './country';
 import { fakeLocationCountryCode } from './country-code';
@@ -199,6 +200,20 @@ export class LocationModule extends SimpleLocationModule {
    */
   county(): string {
     return fakeLocationCounty(this.fakerCore);
+  }
+
+  /**
+   * Returns a random localized city district, or other equivalent subdivision of a city for the locale's country such as a neighborhood, borough, ward, or bairro.
+   * The returned district is not correlated with the result of `city()` or other location methods.
+   *
+   * @example
+   * faker.location.cityDistrict() // 'Downtown'
+   * fakerPT_BR.location.cityDistrict() // 'Jardim das Flores'
+   *
+   * @since 11.0.0
+   */
+  cityDistrict(): string {
+    return fakeLocationCityDistrict(this.fakerCore);
   }
 
   /**
